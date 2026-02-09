@@ -35,7 +35,7 @@ dirs:
 clean:
 	rm -rf $(BUILD_DIR) $(BIN_DIR)
 
-run: $(BOOT_BIN)
+run: do
 	$(QEMU) $(BOOT_BIN)
 
 .PHONY: do clean dirs run
